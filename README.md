@@ -1,4 +1,7 @@
 <h1 align="center">Hi, I'm Ahmad Naufal Firdaus 👋</h1>
+<p align="center">
+  <a href="https://naufalfirdaus.github.io"><img alt="Salesforce Developer, Presales Consultant, Apex · LWC · SFDX · CPQ, Fullstack JS/TS" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1D9BF0&center=true&vCenter=true&width=520&lines=Salesforce+Developer;Presales+Consultant;Apex+%C2%B7+LWC+%C2%B7+SFDX+%C2%B7+CPQ;Fullstack+JS%2FTS"></a>
+</p>
 <p align="center"><b>Salesforce Developer</b> · Apex · LWC · SFDX · CPQ<br/>with a fullstack JavaScript / TypeScript background</p>
 
 ---
@@ -13,10 +16,13 @@
 [![Salesforce Certified Administrator](https://img.shields.io/badge/Salesforce%20Certified-Administrator-00A1E0?style=flat&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/ahmadnaufalfirdaus)
 [![Salesforce Certified Sales Cloud Consultant](https://img.shields.io/badge/Salesforce%20Certified-Sales%20Cloud%20Consultant-00A1E0?style=flat&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/ahmadnaufalfirdaus)
 
-### ⭐ Featured project
+### ⭐ Featured projects
 **[sf-quote-pricing-demo](https://github.com/naufalfirdaus/sf-quote-pricing-demo)**: quote pricing & discount approval on Salesforce.
 Opportunity line items roll up into a weighted discount, the approval level comes from Custom Metadata, and an LWC shows the pricing summary on the Opportunity page.
 `Apex` · `Trigger handler` · `Custom Metadata` · `LWC` · `Jest` · `GitHub Actions`
+
+**[Personal website](https://naufalfirdaus.github.io)** ([source](https://github.com/naufalfirdaus/naufalfirdaus.github.io)): skills, certifications and projects in one page.
+`HTML` · `CSS` · `Vanilla JS` · `Dark/light theme` · `GitHub Pages`
 
 ### 🛠️ Tech stack
 **Salesforce**
