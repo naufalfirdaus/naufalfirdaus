@@ -30,5 +30,17 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 
+### 📊 GitHub stats
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg">
+    <img alt="GitHub stats" src="profile-summary-card-output/github/3-stats.svg" height="180">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=naufalfirdaus&theme=github-dark&hide_border=true">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=naufalfirdaus&theme=default&hide_border=true" height="180">
+  </picture>
+</p>
+
 ### 📫 Reach me
 Open an issue on one of my repos or connect via GitHub.
