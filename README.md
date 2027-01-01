@@ -9,6 +9,10 @@
 - Ship metadata with **SFDX / Salesforce CLI** and source-driven deployments
 - Bring a **fullstack web** mindset (React, Next.js, Node.js) to the Salesforce platform
 
+### 🏅 Certifications
+[![Salesforce Certified Administrator](https://img.shields.io/badge/Salesforce%20Certified-Administrator-00A1E0?style=flat&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/ahmadnaufalfirdaus)
+[![Salesforce Certified Sales Cloud Consultant](https://img.shields.io/badge/Salesforce%20Certified-Sales%20Cloud%20Consultant-00A1E0?style=flat&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/ahmadnaufalfirdaus)
+
 ### ⭐ Featured project
 **[sf-quote-pricing-demo](https://github.com/naufalfirdaus/sf-quote-pricing-demo)**: quote pricing & discount approval on Salesforce.
 Opportunity line items roll up into a weighted discount, the approval level comes from Custom Metadata, and an LWC shows the pricing summary on the Opportunity page.
@@ -48,4 +52,5 @@ Opportunity line items roll up into a weighted discount, the approval level come
 </p>
 
 ### 📫 Reach me
-Open an issue on one of my repos or connect via GitHub.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmad--naufal--firdaus-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-naufal-firdaus/)
+[![Email](https://img.shields.io/badge/Email-naufalfirdausa%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:naufalfirdausa@gmail.com)
