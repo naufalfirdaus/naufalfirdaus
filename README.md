@@ -33,8 +33,8 @@
 ### 📊 GitHub stats
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg">
-    <img alt="GitHub stats" src="profile-summary-card-output/github/3-stats.svg" height="180">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-cards/dark/3-stats.svg">
+    <img alt="GitHub stats" src="profile-cards/light/3-stats.svg" height="180">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=naufalfirdaus&theme=github-dark&hide_border=true">

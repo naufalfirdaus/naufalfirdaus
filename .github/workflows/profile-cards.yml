@@ -14,6 +14,9 @@ jobs:
     name: generate-profile-summary-cards
     steps:
       - uses: actions/checkout@v7.0.1
+      # Action menjalankan `sudo rm -rf ./profile-summary-card-output/` di setiap run
+      # (src/app.ts:195), jadi hasil tiap tema harus disalin keluar folder itu
+      # sebelum langkah berikutnya. AUTO_PUSH false: commit+push dilakukan di langkah akhir.
       - name: Generate cards (light)
         uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
         env:
@@ -22,7 +25,11 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           THEME: "github"
-          AUTO_PUSH: true
+          AUTO_PUSH: false
+      - name: Save light cards
+        run: |
+          sudo mkdir -p profile-cards/light
+          sudo cp profile-summary-card-output/github/3-stats.svg profile-cards/light/3-stats.svg
       - name: Generate cards (dark)
         uses: vn7n24fzkq/github-profile-summary-cards@v0.14.0
         env:
@@ -31,4 +38,21 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           THEME: "github_dark"
-          AUTO_PUSH: true
+          AUTO_PUSH: false
+      - name: Save dark cards
+        run: |
+          sudo mkdir -p profile-cards/dark
+          sudo cp profile-summary-card-output/github_dark/3-stats.svg profile-cards/dark/3-stats.svg
+      - name: Commit and push cards
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" profile-cards
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-cards
+          if git diff --cached --quiet; then
+            echo "No card changes"
+          else
+            git commit -m "Update profile summary cards"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
