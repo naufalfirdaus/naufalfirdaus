@@ -9,6 +9,11 @@
 - Ship metadata with **SFDX / Salesforce CLI** and source-driven deployments
 - Bring a **fullstack web** mindset (React, Next.js, Node.js) to the Salesforce platform
 
+### ⭐ Featured project
+**[sf-quote-pricing-demo](https://github.com/naufalfirdaus/sf-quote-pricing-demo)**: quote pricing & discount approval on Salesforce.
+Opportunity line items roll up into a weighted discount, the approval level comes from Custom Metadata, and an LWC shows the pricing summary on the Opportunity page.
+`Apex` · `Trigger handler` · `Custom Metadata` · `LWC` · `Jest` · `GitHub Actions`
+
 ### 🛠️ Tech stack
 **Salesforce**
 
