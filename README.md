@@ -52,5 +52,6 @@ Opportunity line items roll up into a weighted discount, the approval level come
 </p>
 
 ### 📫 Reach me
+[![Website](https://img.shields.io/badge/Website-naufalfirdaus.github.io-1D4ED8?style=flat&logo=googlechrome&logoColor=white)](https://naufalfirdaus.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmad--naufal--firdaus-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-naufal-firdaus/)
 [![Email](https://img.shields.io/badge/Email-naufalfirdausa%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:naufalfirdausa@gmail.com)
