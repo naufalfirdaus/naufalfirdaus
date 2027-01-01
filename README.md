@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Naufal Firdaus 👋</h1>
+<h1 align="center">Hi, I'm Ahmad Naufal Firdaus 👋</h1>
 <p align="center"><b>Salesforce Developer</b> · Apex · LWC · SFDX · CPQ<br/>with a fullstack JavaScript / TypeScript background</p>
 
 ---
