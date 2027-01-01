@@ -1,0 +1,34 @@
+<h1 align="center">Hi, I'm Naufal Firdaus 👋</h1>
+<p align="center"><b>Salesforce Developer</b> · Apex · LWC · SFDX · CPQ<br/>with a fullstack JavaScript / TypeScript background</p>
+
+---
+
+### ☁️ What I do
+- Build and maintain **Salesforce** solutions: Apex, Lightning Web Components, and platform automation
+- Work with **Salesforce CPQ** / product catalog configuration
+- Ship metadata with **SFDX / Salesforce CLI** and source-driven deployments
+- Bring a **fullstack web** mindset (React, Next.js, Node.js) to the Salesforce platform
+
+### 🛠️ Tech stack
+**Salesforce**
+
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/Apex-1798C1?style=flat&logo=salesforce&logoColor=white)
+![LWC](https://img.shields.io/badge/LWC-032D60?style=flat&logo=salesforce&logoColor=white)
+![SFDX](https://img.shields.io/badge/SFDX%20%2F%20sf%20CLI-0176D3?style=flat&logo=salesforce&logoColor=white)
+![CPQ](https://img.shields.io/badge/Salesforce%20CPQ-0B5CAB?style=flat&logo=salesforce&logoColor=white)
+
+**Web**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+
+### 📫 Reach me
+Open an issue on one of my repos or connect via GitHub.
